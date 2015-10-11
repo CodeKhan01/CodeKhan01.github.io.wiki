@@ -9,3 +9,4 @@ In the last two years since I've been out of traditional schooling, I have becom
 -  "Carol Dweck, Growth Mindsets and Motivation."Youtube. TEDed, 03 October 2009. Web. 05 October 2015  
 
 _- Proofread by Jen Hamilton_
+_- Proofread by juanburgos_
