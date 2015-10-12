@@ -10,3 +10,4 @@ In the last two years since I've been out of traditional schooling, I have becom
 
 _- Proofread by Jen Hamilton_
 _- Proofread by juanburgos_
+_- Proofread by Samuel Shaw_
