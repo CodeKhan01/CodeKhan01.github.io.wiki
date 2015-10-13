@@ -1,1 +1,1 @@
-Just created journal entry
+Developers today are the creators and teachers of software development. They create, design, maintain and update software so that a user can use it to get a specific job done. Developers are highly involved with the designing phase so that they are able to cater their work to a users need. After developing their work, then they teach how to use what they created so that they can have a successful following with their users.
