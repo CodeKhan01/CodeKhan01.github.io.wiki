@@ -1,0 +1,1 @@
+Just created journal entry
