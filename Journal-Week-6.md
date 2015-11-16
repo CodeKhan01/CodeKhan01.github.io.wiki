@@ -1,0 +1,2 @@
+### Week 5 Breakthroughs and learning
+This week at the Iron Yard, we did four apps through collaborative coding. It was a fun experience, and I enjoyed it more than solitary coding. Through my week personal experience of working with others, I completely went through all the emotions and blockers
